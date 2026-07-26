@@ -57,19 +57,4 @@ Use any public repo. Example values:
    client as Server-Sent Events.
 4. Frontend reads the stream chunk-by-chunk and appends text as it arrives.
 
-## Possible extensions (if you want to push it further)
 
-- Deploy backend on Render/Fly.io, frontend on Vercel — full live demo link
-- Cache changelogs by `owner/repo/base/head` in Redis or Mongo
-- Add a "copy as Markdown" / "download" button
-- Swap raw commit messages for full PR diffs for richer summaries
-
-## CV / portfolio bullet points
-
-- Built a full-stack tool that generates categorized release notes from
-  GitHub commit history using the Claude API, with real-time streaming
-  output via Server-Sent Events
-- Integrated GitHub's REST API and an LLM API in a single Express backend,
-  designing a prompt that reliably returns structured Markdown output
-- Implemented token-by-token streaming UI in React using the Fetch
-  Streams API, without any external state-management library
